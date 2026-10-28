@@ -14,7 +14,7 @@ Lost pet recovery platform connecting communities. Built in **6 weeks solo** wit
   <img width="1691" height="680" alt="thumbnail" src="https://github.com/user-attachments/assets/e89aac4e-177f-48d1-92fd-4c6ec5baa152" />
 </a>
 
-[View Full Details →](https://github.com/ur-sq9/Petfinder-Webapp-documentation)
+[View Full Technical Details →](https://github.com/ur-sq9/Petfinder-Webapp-documentation)
 
 ## 📁 Other Projects
 
