@@ -1,4 +1,4 @@
-# 👋 Hi, I'm w-01
+# 👋 Hi, I'm w-01 (pseudoniem)
 
 Full-Stack Developer & System Designer. Strategic thinker, rapid executor. I build scalable systems with an architectural focus and a high-output drive. 
 
